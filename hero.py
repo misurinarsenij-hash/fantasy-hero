@@ -11,3 +11,9 @@ def run():
                     print(f"{hero_name} поднимает щит и держит оборону")
                     def rest():
                         print(f"{hero_name} разбивает лагерь и восстанавливает силы у костра")
+                        run()
+                        fight()
+                        say()
+                        dance()
+                        defend()
+                        rest()
