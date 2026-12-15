@@ -1,3 +1,5 @@
 hero_name = "Фрагорн"
 def run():
     print(f"{hero_name} бежит вперед")
+    def fight():
+        print(f"{hero_name} вступает в бой и наносит мега удар мечом")
