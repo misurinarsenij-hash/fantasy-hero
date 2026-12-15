@@ -5,3 +5,5 @@ def run():
         print(f"{hero_name} вступает в бой и наносит мега удар мечом")
         def say():
             print(f"{hero_name} говорит: За честь и пепси!!!")
+            def dance():
+                print(f"{hero_name} исполняет победный танец щикутини после задания")
